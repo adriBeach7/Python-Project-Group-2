@@ -1,0 +1,40 @@
+"Python": 
+        "code": "CS101",
+        "credits": 4,
+        "prereqs": [],
+        "sem_avail": "All"
+"Mathematics": 
+        "code": "MA101",
+        "credits": 4,
+        "prereqs": [],
+        "sem_avail": "All"
+"Data Structures": 
+        "code": "CS201",
+        "credits": 4,
+        "prereqs": ["Python"],
+        "sem_avail": "All"
+"Database Systems": 
+        "code": "CS202",
+        "credits": 3,
+        "prereqs": ["Python"],
+        "sem_avail": "All"
+"Algorithms": {
+        "code": "CS301",
+        "credits": 4,
+        "prereqs": ["Data Structures"],
+        "sem_avail": "All"
+"Artificial Intelligence":
+        "code": "CS401",
+        "credits": 3,
+        "prereqs": ["Algorithms"],
+        "sem_avail": "All"
+"Machine Learning": 
+        "code": "CS402",
+        "credits": 4,
+        "prereqs": ["Algorithms", "Mathematics"],
+        "sem_avail": "All"
+"Project": 
+        "code": "CS501",
+        "credits": 6,
+        "prereqs": ["Artificial Intelligence", "Machine Learning", "Database Systems"],
+        "sem_avail": "All"
